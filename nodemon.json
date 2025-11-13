@@ -1,0 +1,6 @@
+{
+    "watch": ["app.js", "graphql", "models"],
+    "ext": "js,json,graphql",
+    "ignore:": ["node_modules", ".env"],
+    "exec": "nodemon app.js"
+}
